@@ -40,7 +40,7 @@ Note that some have already been referred to above... this is where most of it w
 ## Wiki Navigation 
 
 ### About Me
-* [[LinkedIn]]
+* [LinkedIn](https://www.linkedin.com/in/damionlyman/)
 * [[About]]
 
 ### Capstone Design (CCC 410)
