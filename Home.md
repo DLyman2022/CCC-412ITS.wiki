@@ -20,4 +20,4 @@ For a more detailed version, please refer to [[Abstract, Problem, and Purpose]],
 ## Summary of Outcomes 
 Before I start talking about this part specifically, please refer to [[Sprint Outcomes]], which will split the outcomes of Sprints 1 through 4 into separate parts. This portion, however, focuses more on the goals/objectives above. 
 
-Firstly, I was able to document the results (albeit not as thoroughly as I would have liked), which can usually be found [here](https://github.com/DLyman2022/CCC-412ITS)
+Firstly, I was able to document the results (albeit not as thoroughly as I would have liked), which can usually be found [here](https://github.com/DLyman2022/CCC-412ITS), but will be listed under the Documentation portion towards the bottom of this landing page 
