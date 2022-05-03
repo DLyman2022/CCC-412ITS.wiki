@@ -1,0 +1,24 @@
+# Background and History
+* Before delving into my project's background and history, I want to make a note that it will be split into at a couple of categories: Web Application Penetration Testing (which I can talk specifically about Penetration Testing), Data Breaches, and vSphere. Will likely update as time goes on, but these are some that are currently pressing. 
+### Web Application Penetration Testing (or at least Penetration Testing) 
+* **Background**: Penetration testing may not be a new idea-- especially when you consider the separate categories. For example, Physical Penetration Testing on _physical_ infrastructure has likely been going on for a bit longer than Digital Penetration Testing. Physical Penetration Testing, which may not have significance in this particular project, but Digital Penetration testing most certainly does. Digital Penetration testing is a concept that appeared more in the 1960s, and gained more traction with the advent of a digital age on the horizon. Since then, these tests have been employed (especially in a more modern age with abundant vulnerabilities) and used to help numerous companies/organizations keep their systems _mostly_ secured.
+* **Current State of Topic**: Penetration testing is what my project is about, albeit Digital compared to Physical. My job is to use tools to see about how far I can go with vulnerabilities and exploit web applications (legally, of course)-- and while there is more to do here, penetration testing is the driving force for this project. 
+
+### Data Breaches/Vulnerabilities 
+* **Background**: As a result of finding vulnerabilities, Data breaches may be the wakeup call to other companies and organizations. Data breaches, like Equifax, Cambridge Analytica, and Yahoo's 3 billion-user data breach, are prime examples why Penetration tests may be needed. Data breaches are more talked about now than before, as they have at least existed since the 1980s, gathering more traction in recent decades (more to the 2000s and 2010s). On a less technical note, data breaches have existed as long as private information has been stored-- so it's an old idea that now have newer meaning in at least the past 20 or so years. Common ways this can be pulled off include Ransomware, Malware, Phishing, and DoS (Denial of Service... perhaps even including DIRECT Denial of Service (DDoS)) attacks. Data breaches are no laughing matter, and they need to be acknowledged as real threats if not already taken seriously. 
+* **Current State of Topic**: While my project may not necessarily be a data-breaching type project where I am going to (hopefully) need legal protection-- data breaches employ some of the techniques that I might have to use if I exploit a particular service/web application. It's not exactly set in stone that I would have to breach data in such a manner as Equifax, Yahoo, Google, Cambridge Analytica, et cetera, but it definitely provides an interesting layer to my topic. 
+
+### vSphere/Virtual Machines
+* **Background**: vSphere itself was created on April 21st of 2009. Since then, it has received constant updates. vCenter itself came around in 2003, but vSphere is what we would call a 'cloud virtualization platform' where instances of machines that you (or anyone else) may need. This has importance to my project because while I am currently running 3 machines locally (totaling about 100 GB of space), having a more available set of systems that I can access remotely would be ideal.
+* **Current State of Topic**: While there are other big names with Cloud Virtualization, such as AWS (with Amazon) and Microsoft Azure-- but vSphere has been big part of my entire collegiate career, as most classes have used it. Anything could be used, essentially, but this has been most of what I've used in my time at the college. 
+
+[[Capstone References]]
+- Note, I haven't added these to my official capstone references yet, but the MLA Citations for the resources used in this case are below (in an MLA Format):
+
+[Guardian, Digital. “The History of Data Breaches.” Digital Guardian, 1 Dec. 2020, https://digitalguardian.com/blog/history-data-breaches.](https://digitalguardian.com/blog/history-data-breaches) 
+
+[Nordli, Brian. “Penetration Testing: What It Is, and How to Do It Well.” Built In, https://builtin.com/cybersecurity/penetration-testing. ](https://builtin.com/cybersecurity/penetration-testing)
+
+[Sec, Info. “The History of Penetration Testing.” Infosec Resources, 4 Sept. 2021, https://resources.infosecinstitute.com/topic/the-history-of-penetration-testing/. ](https://resources.infosecinstitute.com/topic/the-history-of-penetration-testing/)
+
+[“VMware History and Interactive Timeline.” VMware, 20 Oct. 2021, https://www.vmware.com/timeline.html. ](https://www.vmware.com/timeline.html)
