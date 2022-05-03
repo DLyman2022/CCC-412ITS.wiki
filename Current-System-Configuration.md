@@ -38,6 +38,6 @@ Again, there is less to show here than the System Configurations document. There
 
 1) Created an Active Directory box to make a domain/domain controller
 2) Added a firewall (vyos or pfsense, for example)
-3) Remained on the remote system had it not gone down. If you would like to build your environment that way, please refer to [[System Configuration]]
+3) Remained on the remote system had it not gone down. If you would like to build your environment that way, please refer to [[Older System Configuration]]
 
 For any other questions, please refer to [VMWare Documentation](https://docs.vmware.com/en/VMware-Workstation-Pro/index.html), and select the version that you are currently running (mine is VMWare Workstation 15 Pro).
