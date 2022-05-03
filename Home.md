@@ -21,3 +21,37 @@ For a more detailed version, please refer to [[Abstract, Problem, and Purpose]],
 Before I start talking about this part specifically, please refer to [[Sprint Outcomes]], which will split the outcomes of Sprints 1 through 4 into separate parts. This portion, however, focuses more on the goals/objectives above. 
 
 Firstly, I was able to document the results (albeit not as thoroughly as I would have liked), which can usually be found [here](https://github.com/DLyman2022/CCC-412ITS), but will be listed under the Documentation portion towards the bottom of this landing page. Secondly, all tools that either got used or were planned to get used can be found under [[Tool List]], with linked documentation in case there were any questions on their usage. Thirdly, the system was made remote early but fell apart towards the end of the 3rd Sprint due to unfortunate situations where my partition had been wiped despite making exports that failed while importing. The fourth portion in which the testing environment was created was completed both remotely and locally, but when the remote one went down, I had to spend some time redoing it on my local system. Lastly, the Pen test never came to fruition (unfortunately), but with a bit more time on my plate and better time management, I probably would have gotten a better result overall. 
+
+## Documentation Links 
+Note that some have already been referred to above... this is where most of it will be!
+
+[[Old System Inventory]]
+
+[[Current System Inventory]]
+
+[[Older System Configuration]]
+
+[[Current System Configuration]]
+
+[[Sprint Outcomes]]
+
+[[Tool List]] 
+
+## Wiki Navigation 
+
+### About Me
+
+### Capstone Design (CCC 410)
+ 
+### Capstone Design Project Ideas 
+
+### Design Project Milestones
+
+### Sprints 
+> This part can include the [[Sprint Outcomes]], as well, but I made this just for each page (1 through 4) 
+
+### Sprint/Capstone Reflections 
+
+### Sprint/Capstone References 
+
+### Additional
