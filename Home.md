@@ -40,12 +40,27 @@ Note that some have already been referred to above... this is where most of it w
 ## Wiki Navigation 
 
 ### About Me
+* [[LinkedIn]]
+* [[About]]
 
 ### Capstone Design (CCC 410)
- 
-### Capstone Design Project Ideas 
+> This will cover the design projects, 'Concerns and Implications', the 'Topic Ideas', and their respective milestones  
+* [[Topic 1: Focusing on Web Application Pen-Testing]]
+* [[Topic 2: Ripple20 Vulnerabilities in Treck TCP IP Stack]]
+* [[Capstone Decomposition for Topic 1]]
+* [[Design Project 1 Complete]]
+* [[Design Project 2]] 
+* [Design Project 1 Milestone](https://github.com/DLyman2022/CCC-410ITS/milestone/1)
+* [Design Project 2 Milestone ](https://github.com/DLyman2022/CCC-410ITS/milestone/2) 
 
-### Design Project Milestones
+(The paper can be found in either an .HTML zip or a .docx format if you wish to view it)
+
+[Lyman_Constraints and Implications Paper.docx](https://github.com/DLyman2022/CCC-412ITS/files/8614623/Lyman_Constraints.and.Implications.Paper.docx)
+
+[Lyman_Constraints and Implications Paper.zip](https://github.com/DLyman2022/CCC-412ITS/files/8614630/Lyman_Constraints.and.Implications.Paper.zip)
+
+
+
 
 ### Sprints 
 > This part can include the [[Sprint Outcomes]], as well, but I made this just for each page (1 through 4) 
