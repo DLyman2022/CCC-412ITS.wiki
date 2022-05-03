@@ -6,4 +6,4 @@ As of right now, there are three systems (looking to add/configure at least one 
    - LAN (em1) ==> 10.0.17.5/24
    - WAN (em0) ==> 192.168.3.90
 
-# NEW SYSTEM INVENTORY FOUND at [[New System Inventory]]
+# NEW SYSTEM INVENTORY FOUND at [[Current System Inventory]]
