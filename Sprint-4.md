@@ -25,7 +25,7 @@ As part of a mental checklist, I always make sure that they can:
 [[Sprint Outcomes]]
 > This does count what has been pulled off in reflections, plus additional information that may have not been talked about previously. This is where the bulk of most documentation and any additional research will come in, as well.
 
-[[Old System Configuration]]
+[[Older System Configuration]]
 > This shows how the systems were created (configuration, networking, deployment) 
 > This part may not be needed at all, but this comes down to when and if the system gets wiped since it is being worked through a class system/network.
 > Likely to be updated in the next week.
