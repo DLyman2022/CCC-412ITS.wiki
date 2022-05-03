@@ -1,0 +1,1 @@
+You can find the video [here](https://champlain.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=ab91c0cc-1e91-44da-a654-ae7600e61e8a)
