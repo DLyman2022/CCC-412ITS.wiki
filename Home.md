@@ -63,10 +63,10 @@ Note that some have already been referred to above... this is where most of it w
 
 ### Sprints 
 > This part can include the [[Sprint Outcomes]], as well, but I made this just for each page (1 through 4) 
-[[Sprint 1]]
-[[Sprint 2]]
-[[Sprint 3]]
-[[Sprint 4]]
+* [[Sprint 1]]
+* [[Sprint 2]]
+* [[Sprint 3]]
+* [[Sprint 4]]
 
 ### Sprint/Capstone Reflections 
 * [[Weekly Reflection Landing Page]]
