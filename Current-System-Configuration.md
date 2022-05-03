@@ -1,7 +1,7 @@
 ### Configuration (Part 1)
-To follow these steps, make sure you are running VMWare Workstation, and that you have a fair amount of space available. I had to use about 80-150 GBs of space to support a handful of VMs (listed at [[New System Inventory]]).
+To follow these steps, make sure you are running VMWare Workstation, and that you have a fair amount of space available. I had to use about 80-150 GBs of space to support a handful of VMs (listed at [[Current System Inventory]]).
 
-Realistically, there was not a whole lot to do because I just went through using ISOs (supplied either by the websites themselves or if you have access to some ISOs through Champlain, you can obtain them there). Compared to using vCenter/SuperMicro and other related software, you do not have to run through the same instructions found in [[System Configuration]]. Here are some basic steps:
+Realistically, there was not a whole lot to do because I just went through using ISOs (supplied either by the websites themselves or if you have access to some ISOs through Champlain, you can obtain them there). Compared to using vCenter/SuperMicro and other related software, you do not have to run through the same instructions found in [[Older System Configuration]]. Here are some basic steps:
 
 ## Adding a VM + Configurations (Part 2) 
 First thing's first-- creating a new VM requires you to hit File --> New Virtual Machine (as shown below):
