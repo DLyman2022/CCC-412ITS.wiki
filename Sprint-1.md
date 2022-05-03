@@ -6,13 +6,13 @@ While I did give a _slight_ idea of what this sprint was about using the [Projec
 > This is where you will find the project board for this project. It is meant to show the tasks that either still remain open, need to be addressed, or have since then been closed.  
 
 ### Documentation 
-[[System Inventory]]
+[[Old System Inventory]]
 > Likely to be updated, but these are the current systems enabled.
 
-[[Other outcomes]]
+[[Sprint Outcomes]]
 > This does count what has been pulled off in reflections, plus additional information that may have not been talked about previously.
 
-[[System Configuration]]
+[[Older System Configuration]]
 > This shows how the systems were created (configuration, networking, deployment) 
 
 ### Objectives
