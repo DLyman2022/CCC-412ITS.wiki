@@ -20,7 +20,7 @@ This sprint has the main focus on trying to see what I may need to add to this s
 > This shows how the systems were created (configuration, networking, deployment) 
 > This part may not be needed at all, but this comes down to when and if the system gets wiped since it is being worked through a class system/network.
 
-[Tool List](https://github.com/DLyman2022/CCC-410ITS/wiki/Current-list-of-tools-in-mind)
+[[Tool List]]
 > This is a list I created last year, but it will be updated as more tools come to mind (Recently Updated on 3/25/2022)
 
 ### Objectives
