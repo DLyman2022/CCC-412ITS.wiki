@@ -1,0 +1,1 @@
+* Video found @ Panopto for presentation detailing Sprint 1: [Video ](https://champlain.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=a507aa2e-8830-4cd6-ba8d-ae3c00327593)
