@@ -1,5 +1,5 @@
 ## Tools
-* Less descriptive list can be found [here](https://github.com/DLyman2022/CCC-410ITS/issues/3)
+* Less descriptive list can be found [here](https://github.com/DLyman2022/CCC-410ITS/issues/3), but note that it is the original list, not the current list.
 
 ***
 
