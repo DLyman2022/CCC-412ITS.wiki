@@ -12,7 +12,7 @@ We had to configure this by using vCenter and deploying this from an .iso file. 
    * If done correctly, it should look like this:
 ![image](https://user-images.githubusercontent.com/54783242/153786121-a717156b-5dbb-4a6c-83a9-5f1ff58e0d94.png)
 * You mostly need to deal with pfSense default configurations, but you will point the CD drive to the host device afterward. Do a snapshot, call it Base (or otherwise), in case any issues happen along the way. 
-* Afterwards, before we can configure this in a web browser, we need to set the following (to comply with [[System Inventory]]):
+* Afterwards, before we can configure this in a web browser, we need to set the following (to comply with [[Old System Inventory]]):
 1) em0 should have a DHCP address. If your interfaces aren't assigned already, make sure WAN is em0 and LAN is em1.
 2) For WAN/em0, set a static IP (Using 192.168.3.X, where X is a number you choose) with a /24 Subnet. Set the gateway to 192.168.3.250 when prompted.
 3) For LAN/em1, set the static IP to 10.0.17.5 with a /24 Subnet-- but make sure you select no for DHCP at this point in time. The rest of the configuration will begin after we start configuring management (mgmt1).
